@@ -1,0 +1,14 @@
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\bin\Debug\net10.0\Hometask.exe
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\bin\Debug\net10.0\Hometask.deps.json
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\bin\Debug\net10.0\Hometask.runtimeconfig.json
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\bin\Debug\net10.0\Hometask.dll
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\bin\Debug\net10.0\Hometask.pdb
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.AssemblyInfoInputs.cache
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.AssemblyInfo.cs
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.csproj.CoreCompileInputs.cache
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.dll
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\refint\Hometask.dll
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.pdb
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\Hometask.genruntimeconfig.cache
+C:\Users\shahr\Desktop\Hometask-oxironi rekursiya\Hometask\obj\Debug\net10.0\ref\Hometask.dll

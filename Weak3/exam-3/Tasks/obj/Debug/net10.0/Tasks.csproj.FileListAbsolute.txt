@@ -1,0 +1,14 @@
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\bin\Debug\net10.0\Tasks.exe
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\bin\Debug\net10.0\Tasks.deps.json
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\bin\Debug\net10.0\Tasks.runtimeconfig.json
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\bin\Debug\net10.0\Tasks.dll
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\bin\Debug\net10.0\Tasks.pdb
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.AssemblyInfoInputs.cache
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.AssemblyInfo.cs
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.csproj.CoreCompileInputs.cache
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.dll
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\refint\Tasks.dll
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.pdb
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\Tasks.genruntimeconfig.cache
+C:\Users\shahr\OneDrive\Desktop\exam\Tasks\obj\Debug\net10.0\ref\Tasks.dll

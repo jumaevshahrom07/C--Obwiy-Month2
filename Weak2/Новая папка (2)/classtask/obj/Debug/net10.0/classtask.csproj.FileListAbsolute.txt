@@ -1,0 +1,14 @@
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\bin\Debug\net10.0\classtask.exe
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\bin\Debug\net10.0\classtask.deps.json
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\bin\Debug\net10.0\classtask.runtimeconfig.json
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\bin\Debug\net10.0\classtask.dll
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\bin\Debug\net10.0\classtask.pdb
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.AssemblyInfoInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.AssemblyInfo.cs
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.csproj.CoreCompileInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.dll
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\refint\classtask.dll
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.pdb
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\classtask.genruntimeconfig.cache
+C:\Users\shahr\OneDrive\Desktop\Новая папка (2)\classtask\obj\Debug\net10.0\ref\classtask.dll

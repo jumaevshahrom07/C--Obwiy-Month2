@@ -1,0 +1,15 @@
+﻿using Task2;
+PassengerCar passengerCar = new PassengerCar("Toyota Camry", 180, 1500, 4, 5);
+passengerCar.ShowPassengerInfo();
+Console.WriteLine();
+CargoCar cargoCar = new CargoCar("Volvo Truck", 120, 8000, 6, 20000);
+cargoCar.ShowCargoInfo();
+Console.WriteLine();
+PassengerPlane passengerPlane = new PassengerPlane("Airplane - Tajikistan", 850, 79000, 35.8, 180);
+passengerPlane.ShowPassengerPlaneInfo();
+Console.WriteLine();
+CargoPlane cargoPlane = new CargoPlane("Cargo China", 830, 120000, 60.3, 70000);
+cargoPlane.ShowCargoPlaneInfo();
+Console.WriteLine();
+Train train = new Train("Express Train", 140, 500000, 12);
+train.ShowInfo();

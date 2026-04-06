@@ -1,0 +1,32 @@
+namespace HomeTask;
+
+public class PaymentCard
+{
+    public double Balance { get; set; }
+
+    public PaymentCard(double balance)
+    {
+        Balance = balance;
+    }
+
+    public bool TakeMoney(double amount)
+    {
+        if (Balance >= amount)
+        {
+            Balance -= amount;
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+
+    public void AddMoney(double amount)
+    {
+        if (amount > 0)
+        {
+            Balance += amount;
+        }
+    }
+}

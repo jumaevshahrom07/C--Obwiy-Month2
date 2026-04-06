@@ -1,0 +1,14 @@
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\bin\Debug\net10.0\ClassTask1.exe
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\bin\Debug\net10.0\ClassTask1.deps.json
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\bin\Debug\net10.0\ClassTask1.runtimeconfig.json
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\bin\Debug\net10.0\ClassTask1.dll
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\bin\Debug\net10.0\ClassTask1.pdb
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.AssemblyInfoInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.AssemblyInfo.cs
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.csproj.CoreCompileInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.dll
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\refint\ClassTask1.dll
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.pdb
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ClassTask1.genruntimeconfig.cache
+C:\Users\shahr\OneDrive\Desktop\Polymorphizm-ClassTasks1\ClassTask1\obj\Debug\net10.0\ref\ClassTask1.dll

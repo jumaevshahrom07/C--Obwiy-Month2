@@ -1,0 +1,14 @@
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\bin\Debug\net10.0\HomaeTask-Collection-List.exe
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\bin\Debug\net10.0\HomaeTask-Collection-List.deps.json
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\bin\Debug\net10.0\HomaeTask-Collection-List.runtimeconfig.json
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\bin\Debug\net10.0\HomaeTask-Collection-List.dll
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\bin\Debug\net10.0\HomaeTask-Collection-List.pdb
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.AssemblyInfoInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.AssemblyInfo.cs
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.csproj.CoreCompileInputs.cache
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.dll
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\refint\HomaeTask-Collection-List.dll
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.pdb
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\HomaeTask-Collection-List.genruntimeconfig.cache
+C:\Users\shahr\OneDrive\Desktop\Collection-ClassTask1\HomeTask-Collection-List\obj\Debug\net10.0\ref\HomaeTask-Collection-List.dll
